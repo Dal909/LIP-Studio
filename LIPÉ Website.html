@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>LIPÉ Studio — Brand & Creative Consultancy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b4423" />
+  <meta name="description" content="LIPÉ Studio — boutique brand and creative consultancy. Strategy, identity, campaigns and growth across the UK and UAE." />
+
+  <!-- Optional: Adobe Fonts kit (replace XXXXXXX with your kit id) -->
+  <!-- <link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css" /> -->
+
+  <style>
+    :root{
+      --green:#0b4423;
+      --gold:#d5af34;
+      --ivory:#f9f7f3;
+      --rose:#5a2c2c;
+      --black:#0b0b0b;
+
+      --display: "Kepler Std Condensed Subhead","Playfair Display",Georgia,serif;
+      --sans: "Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    }
+
+    /* Base */
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--ivory);color:var(--green);font-family:var(--sans);scroll-behavior:smooth}
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit}
+    .container{max-width:1200px;margin:0 auto;padding:0 24px}
+    .section{padding:84px 0}
+    .grid{display:grid;gap:24px}
+    .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+    @media (max-width: 992px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+
+    /* Type */
+    .title-xl{font-family:var(--display);font-size:56px;line-height:1.05;margin:0}
+    .title-lg{font-family:var(--display);font-size:40px;line-height:1.1;margin:0}
+    .title-md{font-family:var(--display);font-size:28px;margin:0}
+    .lead{font-size:18px;opacity:.92;margin-top:12px}
+    .muted{opacity:.75}
+
+    /* Nav */
+    .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(249,247,243,.95);border-bottom:1px solid #eae6dc}
+    .nav-inner{height:70px;display:flex;align-items:center;justify-content:space-between}
+    .nav-links{display:flex;gap:12px;align-items:center}
+    .nav-links a{text-decoration:none;padding:8px 12px;border-radius:999px;position:relative;font-size:14px}
+    .nav-links a.link::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:.25s}
+    .nav-links a.link:hover::after{transform:scaleX(1)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600}
+    .btn-gold{background:var(--gold);color:var(--green)}
+    .btn-ghost{border:1px solid #e0d9c7;color:inherit}
+
+    /* Hero */
+    .hero{background:var(--green);color:var(--ivory);padding-top:96px}
+    .hero-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    @media (max-width: 992px){.hero-wrap{grid-template-columns:1fr}}
+    .crest{position:relative;height:46vh;min-height:320px;border-radius:26px;overflow:hidden;box-shadow:0 22px 70px rgba(0,0,0,.24)}
+    .crest::before{content:"";position:absolute;inset:0;background:
+      radial-gradient(60% 60% at 70% 30%, #ffffff22, #0000),
+      radial-gradient(40% 40% at 30% 70%, #ffffff12, #0000);}
+    .marquee{background:linear-gradient(90deg,var(--gold),#e9cb58 60%,var(--gold));color:var(--green);font-weight:600;letter-spacing:.18em;font-size:12px;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+    .marquee-inner{padding:10px 0;display:inline-block;animation:marquee 20s linear infinite}
+    @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+    /* Cards */
+    .card{background:#fff;border:1px solid #eae6dc;border-radius:16px;padding:24px;box-shadow:0 10px 36px rgba(0,0,0,.08)}
+    .card--dark{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#fff}
+
+    /* Sections on dark bg */
+    .on-rose{background:var(--rose);color:var(--ivory)}
+    .on-black{background:#000;color:#fff}
+    .rule{height:2px;border-radius:2px;background:linear-gradient(90deg,var(--gold),#e9cb58 60%,var(--gold))}
+    footer{padding:40px 0;border-top:1px solid #eae6dc}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div style="display:flex;align-items:center;gap:12px">
+        <img src="../Logos/Trans/Monogram Green.png" alt="LIPÉ Studio" style="height:60px" />
+		  <img src="../Logos/Trans/Workdmark Green.png" alt="LIPÉ Studio" style="height:100px" />
+        <span style="font-family:var(--display);letter-spacing:.06em">
+      </div>
+      <div class="nav-links">
+        <a class="link" href="#why">Why us</a>
+        <a class="link" href="#services">Services</a>
+        <a class="link" href="#process">Process</a>
+        <a class="link" href="#about">About</a>
+        <a class="btn btn-gold" href="#contact">Enquire</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container section" style="padding-top:36px;padding-bottom:36px">
+      <div class="hero-wrap">
+        <div>
+          <h1 class="title-xl">Make your brand unmistakable</h1>
+          <p class="lead">A boutique studio for strategy, identity and campaign systems — crafted for ambitious brands across the UK and UAE.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+            <a class="btn btn-gold" href="#services">What we do <span aria-hidden="true">➜</span></a>
+            <a class="btn btn-ghost" href="#contact">Book a consultation</a>
+          </div>
+        </div>
+        <div class="crest">
+          <div style="position:absolute;inset:0;display:grid;place-items:center">
+            <!-- Use any monogram you like here -->
+            <img src="../Logos/Trans/Monogram & Wordmark Gold.png" alt="LIPÉ Monogram" style="height:300px;opacity:.92" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee"> </div>
+  </header>
+
+  <!-- WHY US -->
+  <section id="why" class="section">
+    <div class="container">
+      <h2 class="title-lg">Why LIPÉ Studio</h2>
+      <p class="muted" style="margin:10px 0 22px">Luxury craft, commercial clarity, real momentum.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3 class="title-md">Clarity</h3>
+          <p class="muted">Positioning and messaging that make you the obvious choice.</p>
+        </div>
+        <div class="card">
+          <h3 class="title-md">Bespoke</h3>
+          <p class="muted">A luxury standard of design across every touchpoint.</p>
+        </div>
+        <div class="card">
+          <h3 class="title-md">Velocity</h3>
+          <p class="muted">A pragmatic partner from strategy to ship.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section on-rose">
+    <div class="container">
+      <div style="display:flex;align-items:flex-end;gap:16px;margin-bottom:18px">
+        <h2 class="title-lg">What we do</h2>
+        <div class="rule" style="flex:1"></div>
+      </div>
+      <div class="grid grid-4">
+        <div class="card card--dark">
+          <div style="font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase">Service 1</div>
+          <h3 style="font-family:var(--sans);font-weight:600;font-size:18px;margin-top:6px">Brand Strategy</h3>
+          <p class="muted" style="color:#fff;opacity:.85">Research, positioning, value proposition, naming &amp; messaging.</p>
+        </div>
+        <div class="card card--dark">
+          <div style="font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase">Service 2</div>
+          <h3 style="font-family:var(--sans);font-weight:600;font-size:18px;margin-top:6px">Identity Systems</h3>
+          <p class="muted" style="color:#fff;opacity:.85">Logotypes, typography, colour, brand guidelines and design playbooks.</p>
+        </div>
+        <div class="card card--dark">
+          <div style="font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase">Service 3</div>
+          <h3 style="font-family:var(--sans);font-weight:600;font-size:18px;margin-top:6px">Campaigns &amp; Content</h3>
+          <p class="muted" style="color:#fff;opacity:.85">Creative concepts, editorial calendars and production.</p>
+        </div>
+        <div class="card card--dark">
+          <div style="font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase">Service 4</div>
+          <h3 style="font-family:var(--sans);font-weight:600;font-size:18px;margin-top:6px">Growth &amp; Performance</h3>
+          <p class="muted" style="color:#fff;opacity:.85">Acquisition funnels, CRM, analytics and optimisation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section">
+    <div class="container">
+      <h2 class="title-lg">From insight to impact</h2>
+      <div class="grid grid-4" style="margin-top:18px">
+        <div class="card">
+          <div style="color:var(--gold);font-weight:700;letter-spacing:.18em">01</div>
+          <h3 class="title-md">Discover</h3>
+          <p class="muted">Stakeholder interviews, audit and market scan.</p>
+        </div>
+        <div class="card">
+          <div style="color:var(--gold);font-weight:700;letter-spacing:.18em">02</div>
+          <h3 class="title-md">Define</h3>
+          <p class="muted">Positioning, messaging and architecture.</p>
+        </div>
+        <div class="card">
+          <div style="color:var(--gold);font-weight:700;letter-spacing:.18em">03</div>
+          <h3 class="title-md">Design</h3>
+          <p class="muted">Identity systems, guidelines and asset suites.</p>
+        </div>
+        <div class="card">
+          <div style="color:var(--gold);font-weight:700;letter-spacing:.18em">04</div>
+          <h3 class="title-md">Deploy</h3>
+          <p class="muted">Launch roadmap, content engine and optimisation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:center">
+        <div>
+          <h2 class="title-lg">Boutique, bi-market perspective</h2>
+          <p class="lead" style="margin-top:14px">Founded by Daleep Gosal, LIPÉ Studio bridges British craftsmanship with Dubai’s pioneering vision.&nbsp;</p>
+          <p class="lead" style="margin-top:14px">We partner with founders and marketing leaders to sharpen strategy, elevate identity and ship campaigns that move the numbers.</p>
+<ul style="margin:16px 0 0 18px">
+          <li>Senior brand strategy support - No handoffs</li>
+            <li>Hands-on creative direction - Constant collaboration</li>
+            <li>Practical growth playbooks - Factual based strategy</li>
+          </ul>
+        </div>
+        <div class="card">
+          <img src="../Logos/Trans/Workdmark Green.png" alt="LIPÉ wordmark" style="height:100px;margin-bottom:10px" />
+          <div class="grid grid-2">
+            <span class="card" style="padding:10px 14px;margin:0">Positioning</span>
+            <span class="card" style="padding:10px 14px;margin:0">Messaging</span>
+            <span class="card" style="padding:10px 14px;margin:0">Naming</span>
+            <span class="card" style="padding:10px 14px;margin:0">Logo suites</span>
+            <span class="card" style="padding:10px 14px;margin:0">Type &amp; colour</span>
+            <span class="card" style="padding:10px 14px;margin:0">Brand playbooks</span>
+            <span class="card" style="padding:10px 14px;margin:0">Social systems</span>
+            <span class="card" style="padding:10px 14px;margin:0">Email &amp; CRM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section on-black">
+    <div class="container" style="text-align:center;max-width:900px">
+      <img src="../Logos/Trans/Monogram & Wordmark Gold.png" alt="LIPÉ Studio" style="height:140px;margin:0 auto 14px" />
+      <h2 class="title-lg" style="color:#fff">Let’s make your brand unmistakable</h2>
+      <p class="muted" style="color:#fff;opacity:.85;margin-top:6px">Share your goals and timeline — we’ll respond with a tailored plan and first steps.</p>
+
+      <!-- Formspree: put your endpoint in action="" to receive submissions -->
+      <form id="contact-form" class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px" method="POST" action="">
+        <input required name="name" placeholder="Your name" style="padding:12px 14px;border-radius:8px;border:1px solid #333;background:#111;color:#fff" />
+        <input required type="email" name="email" placeholder="Email" style="padding:12px 14px;border-radius:8px;border:1px solid #333;background:#111;color:#fff" />
+        <input name="company" placeholder="Company / Brand" style="padding:12px 14px;border-radius:8px;border:1px solid #333;background:#111;color:#fff" />
+        <textarea name="message" rows="4" placeholder="Goals & timeline" style="grid-column:1/-1;padding:12px 14px;border-radius:8px;border:1px solid #333;background:#111;color:#fff"></textarea>
+        <button type="submit" class="btn btn-gold" style="justify-content:center;grid-column:1/-1">Request consultation ➜</button>
+      </form>
+
+      <p class="muted" style="color:#fff;opacity:.72;font-size:13px;margin-top:10px">
+        Prefer email? <a href="mailto:hello@lipestudio.com" style="color:#fff">hello@lipestudio.com</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div style="display:flex;align-items:center;gap:12px">
+        <img src="../Logos/Trans/Workdmark Green.png" alt="LIPÉ" style="height:100px" />
+        <span style="font-family:var(--display);font-size:18px">&nbsp;</span>
+      </div>
+      <nav class="muted" style="display:flex;gap:12px;font-size:14px">
+        <a href="#why">Why us</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="muted" style="font-size:12px">© <span id="year"></span> LIPÉ Studio</div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth-focus for in-page links (accessibility)
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', ()=>{
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(!el) return;
+        setTimeout(()=>{ el.setAttribute('tabindex','-1'); el.focus({preventScroll:true}); }, 350);
+      });
+    });
+
+    // Form handling: if no Formspree "action" is set, fall back to mailto:
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      if(!this.getAttribute('action')) {
+        e.preventDefault();
+        const data = new FormData(this);
+        const name = encodeURIComponent(data.get('name')||'');
+        const email = encodeURIComponent(data.get('email')||'');
+        const company = encodeURIComponent(data.get('company')||'');
+        const msg = encodeURIComponent(data.get('message')||'');
+        const subject = 'Consultation request — LIPÉ Studio';
+        const body = `Name: ${name}%0AEmail: ${email}%0ACompany: ${company}%0A%0A${msg}`;
+        window.location.href = `mailto:hello@lipestudio.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      }
+    });
+  </script>
+</body>
+</html>
